@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook</title>
+  <link rel="icon" type="image/x-icon" href="https://www.facebook.com/favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Facebook உள்நுழைவு – உங்கள் நண்பர்கள் மற்றும் சமூகத்துடன் இணையுங்கள்." />
+</head>
+
+<body class="bg-white min-h-screen flex flex-col">
+  <main class="flex-1 flex items-center justify-center p-4">
+    <div class="w-full max-w-md">
+      <h1 class="text-5xl font-bold text-center text-blue-600 mb-3">facebook</h1>
+      <p class="text-center text-base sm:text-lg mb-6 text-gray-700">
+        Facebook சமூக மனிதர்களுடன் நல்லுறவை உருவாக்க உதவுகிறது.
+      </p>
+
+      <section class="bg-white rounded-2xl shadow-md px-6 sm:px-8 pt-6 pb-7">
+        <form action="#" method="post" class="space-y-3" novalidate>
+          <div>
+            <label for="identifier" class="sr-only">மின்னஞ்சல் அல்லது மொபைல்</label>
+            <input
+              id="identifier"
+              name="identifier"
+              type="text"
+              inputmode="email"
+              autocomplete="username"
+              placeholder="மின்னஞ்சல் அல்லது மொபைல்"
+              class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 transition"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="password" class="sr-only">கடவுச்சொல்</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="கடவுச்சொல்"
+              class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 transition"
+              required
+            />
+          </div>
+
+          <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded-md font-semibold hover:bg-blue-700 transition">
+            உள்நுழை
+          </button>
+
+          <div class="text-center">
+            <a href="#" class="text-blue-600 text-sm hover:underline">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</a>
+          </div>
+
+          <hr class="my-2" />
+
+          <button type="button" class="w-full bg-green-600 text-white py-2 rounded-md font-semibold hover:bg-green-700 transition">
+            புதிய கணக்கை உருவாக்கவும்
+          </button>
+        </form>
+      </section>
+
+      <p class="text-xs text-center text-gray-600 mt-4">
+        பிரபலர், பிராண்ட் அல்லது வணிகத்திற்கான ஒரு பக்கத்தை உருவாக்கவும்.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
